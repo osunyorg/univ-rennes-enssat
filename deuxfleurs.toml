@@ -23,6 +23,10 @@ from = "/actualites/offre-de-formation/ingenieur-e-photonique/index.html"
 to = "/fr/actualites/offre-de-formation/ingenieur-e-photonique/"
 
 [[redirects]]
+from = "/fr/actualites/2026-12-10-kate-shaw-8217-s-seminar-physics-across-borders/index.html"
+to = "/fr/actualites/2026-10-15-kate-shaw-8217-s-seminar-physics-across-borders/"
+
+[[redirects]]
 from = "/equipe/engagements-et-certifications/index.html"
 to = "/fr/l-ecole/engagements-et-certifications/"
 
@@ -253,6 +257,10 @@ to = "/fr/contact/"
 [[redirects]]
 from = "/equipe/choisir-lenssat/index.html"
 to = "/fr/l-ecole/choisir-lenssat/"
+
+[[redirects]]
+from = "/en/posts/2026-12-10-kate-shaw-8217-s-seminar-physics-across-borders/index.html"
+to = "/en/posts/2026-10-15-kate-shaw-8217-s-seminar-physics-across-borders/"
 
 [[redirects]]
 from = "/vie-etudiante/culture-et-loisirs/index.html"
