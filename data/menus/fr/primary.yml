@@ -66,8 +66,8 @@ items:
   kind: page
   new_tab: false
   children:
-  - title: Ingénieur·e Informatique
-    slug: ingenieur-e-informatique
+  - title: Ingénieur·e Informatique (étudiant·e)
+    slug: ingenieur-e-informatique-etudiant-e
     target: "/fr/formations/ingenieure-informatique/"
     kind: program
     new_tab: false
@@ -75,8 +75,8 @@ items:
     descendants_targets: []
     path: "/programs/ingenieure-informatique"
     file: content/fr/programs/ingenieure-informatique/_index.html
-  - title: Ingénieur·e Photonique
-    slug: ingenieur-e-photonique
+  - title: Ingénieur·e Photonique (étudiant·e)
+    slug: ingenieur-e-photonique-etudiant-e
     target: "/fr/formations/ingenieure-photonique/"
     kind: program
     new_tab: false
@@ -84,8 +84,8 @@ items:
     descendants_targets: []
     path: "/programs/ingenieure-photonique"
     file: content/fr/programs/ingenieure-photonique/_index.html
-  - title: Apprenti·e ingénieur·e Informatique
-    slug: apprenti-e-ingenieur-e-informatique
+  - title: Ingénieur·e Informatique (apprenti·e)
+    slug: ingenieur-e-informatique-apprenti-e
     target: "/fr/formations/apprentie-ingenieure-informatique/"
     kind: program
     new_tab: false
@@ -93,8 +93,8 @@ items:
     descendants_targets: []
     path: "/programs/apprentie-ingenieure-informatique"
     file: content/fr/programs/apprentie-ingenieure-informatique/_index.html
-  - title: Apprenti·e Ingénieur·e Photonique
-    slug: apprenti-e-ingenieur-e-photonique
+  - title: Ingénieur·e Photonique (apprenti·e)
+    slug: ingenieur-e-photonique-apprenti-e
     target: "/fr/formations/apprentie-ingenieure-photonique/"
     kind: program
     new_tab: false
